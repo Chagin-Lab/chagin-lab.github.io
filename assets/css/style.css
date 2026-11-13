@@ -172,6 +172,7 @@ section.block { padding: 90px 0; }
 .monogram { width: 92px; height: 92px; border-radius: 50%; display: grid; place-items: center; font: 600 34px/1 var(--serif); color: var(--ink);
   background: conic-gradient(var(--rfp) 0 25%, var(--yfp) 0 50%, var(--gfp) 0 75%, var(--cfp) 0); margin-bottom: 22px; position: relative; }
 .monogram::after { content: "AC"; position: absolute; inset: 7px; border-radius: 50%; background: var(--paper); display: grid; place-items: center; }
+.pi-photo { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; border: 4px solid var(--ink); box-shadow: 0 0 0 3px var(--rfp); margin-bottom: 22px; }
 .pi-card h3 { font-size: 26px; margin-bottom: 6px; }
 .pi-card .role { color: #c9ccd3; font-size: 15px; margin-bottom: 18px; }
 .pi-card a { color: var(--yfp); font-size: 14.5px; }
@@ -204,6 +205,23 @@ footer .wrap { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; }
 footer strong { color: #fff; font-family: var(--serif); font-size: 18px; font-weight: 600; }
 footer p { margin: 0 0 8px; line-height: 1.6; }
 footer a { color: #d7dae0; }
+
+/* members */
+h3.sub { font-size: 24px; margin: 0 0 24px; padding-top: 4px; }
+.members { display: grid; grid-template-columns: repeat(4, 1fr); gap: 34px 22px; margin-bottom: 64px; }
+.member { text-align: center; display: flex; flex-direction: column; align-items: center; }
+.member img { width: 136px; height: 136px; border-radius: 50%; object-fit: cover; border: 4px solid var(--paper); box-shadow: 0 0 0 2.5px var(--ring, var(--rfp)); margin-bottom: 14px; }
+.member:nth-child(4n+2) img { --ring: var(--yfp); }
+.member:nth-child(4n+3) img { --ring: var(--cfp); }
+.member:nth-child(4n+4) img { --ring: var(--gfp); }
+.member .name { font: 600 18px/1.3 var(--serif); color: var(--ink); }
+.member .name a { color: var(--ink); }
+.member .name a:hover { color: var(--accent); }
+.member .role { font-size: 13.5px; color: var(--ink-3); margin-top: 3px; }
+@media (max-width: 760px) {
+  .members { grid-template-columns: repeat(2, 1fr); gap: 28px 14px; }
+  .member img { width: 112px; height: 112px; }
+}
 
 /* ---------- responsive ---------- */
 @media (max-width: 980px) {
