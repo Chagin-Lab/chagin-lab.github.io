@@ -260,3 +260,18 @@ h4.group { font: 600 12px/1.4 var(--sans); letter-spacing: 0.16em; text-transfor
 .alumni li a { color: var(--ink-2); }
 .alumni li a:hover { color: var(--accent); }
 @media (max-width: 860px) { .alumni { grid-template-columns: 1fr; } .members.pi-row { grid-template-columns: repeat(2, 1fr); } }
+
+/* alumni page */
+.alumni-link { color: var(--ink-3); font-size: 15px; margin: -24px 0 56px; }
+.alumni-list { list-style: none; margin: 0 0 56px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px 28px; }
+.alum { display: flex; align-items: center; gap: 16px; }
+.alum img, .alum .avatar { width: 72px; height: 72px; border-radius: 50%; flex: none; box-shadow: 0 0 0 2px var(--rule); }
+.alum img { object-fit: cover; }
+.alum .avatar { display: flex; align-items: center; justify-content: center; background: var(--paper-2); color: var(--ink-3); font: 600 22px/1 var(--serif); letter-spacing: 0.02em; }
+.alum .name { display: block; font: 600 18px/1.3 var(--serif); color: var(--ink); }
+.alum .name a { color: var(--ink); }
+.alum .name a:hover { color: var(--accent); }
+.alum .desc { display: block; font-size: 14px; line-height: 1.4; color: var(--ink-3); margin-top: 3px; }
+.nav ul a[aria-current="page"] { color: var(--ink); border-bottom: 2px solid var(--rfp); padding-bottom: 4px; }
+@media (max-width: 980px) { .alumni-list { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) { .alumni-list { grid-template-columns: 1fr; } }
