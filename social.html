@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our social life · Chagin Lab · University of Gothenburg</title>
+  <meta name="description" content="Lunches, conferences and other moments from life in the Chagin Lab, University of Gothenburg.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Chagin Lab</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="navlinks">Menu</button>
+    <ul id="navlinks">
+      <li><a href="index.html#research">Research</a></li>
+      <li><a href="index.html#highlights">Highlights</a></li>
+      <li><a href="index.html#imaging">Bone in 3D</a></li>
+      <li><a href="index.html#publications">Publications</a></li>
+      <li><a href="index.html#pi">PI</a></li>
+      <li><a href="index.html#people">People</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="alumni.html">Alumni</a></li>
+      <li><a href="social.html" aria-current="page">Our social life</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="block social-page" id="top">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow"><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Beyond the bench</p>
+        <h2>Our social life</h2>
+      </div>
+      <p>Science is better with good company. A few moments from lab lunches, conferences and other gatherings. More photos will be added over time.</p>
+    </div>
+    <div class="life">
+      <figure>
+        <img src="assets/img/lab-lunch.jpg" alt="Lab members gathered around a table for lunch" loading="lazy">
+        <figcaption>Lab lunch</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/lab-conference.jpg" alt="Lab members together at a scientific conference" loading="lazy">
+        <figcaption>At a conference</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p><strong>Chagin Lab</strong></p>
+      <p>University of Gothenburg · Sahlgrenska Academy</p>
+      <p>© <span id="yr">2026</span> Chagin Lab</p>
+    </div>
+    <div>
+      <p><b style="color:#fff">Image credits.</b> Figure panels are from the cited articles. Nature Biomedical Engineering 2026 (Chu et al.) and Nature Communications 2024 (Xie et al.) are open access under CC BY 4.0. Nature 2019 (Newton et al.) © Springer Nature and Science Translational Medicine 2026 (Chu et al.) © AAAS are reproduced from the authors' own work for non-commercial academic use. Photos: Chagin Lab.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // mobile menu
+  const t = document.querySelector('.nav-toggle'), l = document.getElementById('navlinks');
+  t.addEventListener('click', () => { const o = l.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+</script>
+</body>
+</html>
