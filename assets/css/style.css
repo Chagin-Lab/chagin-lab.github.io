@@ -391,3 +391,17 @@ h4.group { color: var(--clay); }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--clay); outline-offset: 3px; }
 @media (max-width: 980px) { .hero-art { max-width: 360px; } .strip .mosaic { grid-template-columns: 1fr; } }
 @media (max-width: 760px) { .brand img { height: 44px; } }
+
+/* Moments: single photos with captions */
+.moments figure { margin: 0 0 22px; break-inside: avoid; }
+.moments figure a { margin: 0 0 9px; }
+.moments figcaption { font-size: 14.5px; line-height: 1.4; color: var(--ink); }
+.moments figcaption span { display: block; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--clay); margin-top: 2px; }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 4px; }
+.jump a { font-size: 13.5px; font-weight: 500; color: var(--green); border: 1px solid var(--rule); background: #fbf9f4; padding: 6px 14px; border-radius: 99px; }
+.jump a:hover { background: var(--green); color: #fff; text-decoration: none; border-color: var(--green); }
+.event:first-of-type { margin-top: 36px; }
+.event { scroll-margin-top: 90px; }
+/* Moments: row-wise reading order (newest first, left to right) */
+.event-photos.moments { column-width: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 26px 18px; align-items: start; }
+.moments figure { margin: 0; }
