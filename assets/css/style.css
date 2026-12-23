@@ -1,18 +1,20 @@
-/* Chagin Lab — single-page site. Palette borrows the four Confetti reporter colours. */
+/* Chagin Lab — Warm Nordic theme: linen, forest green, clay. */
 :root {
-  --paper: #f8f6f1;
-  --paper-2: #efebe3;
-  --ink: #15171c;
-  --ink-2: #4a4f5a;
-  --ink-3: #7b808b;
-  --rule: #d9d4c9;
-  --night: #0e1116;
-  --night-2: #181c23;
-  --rfp: #e0483e;
-  --yfp: #efc13a;
-  --cfp: #35a9c4;
-  --gfp: #46b06a;
-  --accent: #b8372e;           /* deepened RFP for text links */
+  --paper: #f3efe6;
+  --paper-2: #ebe5d8;
+  --ink: #26302b;
+  --ink-2: #565d52;
+  --ink-3: #7d8173;
+  --rule: #d9d1c0;
+  --night: #1f2c25;
+  --night-2: #2a3a31;
+  --green: #3f5e4d;
+  --clay: #b8704a;
+  --rfp: #b8704a;              /* legacy names, now the Warm Nordic palette */
+  --yfp: #c9a45c;
+  --cfp: #6f8f9a;
+  --gfp: #3f5e4d;
+  --accent: #9c5733;           /* clay, deepened for text links */
   --serif: "Fraunces", Georgia, "Times New Roman", serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --max: 1180px;
@@ -312,3 +314,80 @@ h4.group { font: 600 12px/1.4 var(--sans); letter-spacing: 0.16em; text-transfor
 
 .event-photos .vid { margin: 0 0 14px; break-inside: avoid; border-radius: 10px; overflow: hidden; border: 1px solid var(--rule); background: #000; }
 .event-photos .vid video { width: 100%; height: auto; }
+
+/* ================= Warm Nordic theme overrides ================= */
+body { background: var(--paper); color: var(--ink); }
+h1, h2, h3 { font-weight: 400; letter-spacing: -0.015em; }
+.eyebrow { color: var(--clay); font-weight: 600; letter-spacing: 0.14em; }
+.nav { background: rgba(243, 239, 230, 0.93); }
+.nav .wrap { height: 78px; }
+.brand { gap: 14px; font: 500 22px/1 var(--serif); color: var(--green); }
+.brand img { height: 52px; width: auto; }
+.nav ul a[aria-current="page"] { border-bottom-color: var(--clay); }
+
+.hero { padding: 64px 0 72px; }
+.hero h1 { font-weight: 300; }
+.hero h1 em { color: var(--clay); }
+.hero-art { background: var(--paper-2); border-radius: 50%; aspect-ratio: 1; display: grid; place-items: center; padding: 7%; max-width: 520px; justify-self: center; width: 100%; }
+.hero-art img { width: 100%; height: auto; }
+.btn { border-color: var(--green); color: var(--green); }
+.btn:hover { background: var(--green); color: var(--paper); }
+.btn.solid { background: var(--green); color: #fff; }
+.btn.solid:hover { background: var(--accent); border-color: var(--accent); }
+.affil { border-top-color: var(--rule); }
+
+.strip { padding: 0 0 72px; }
+.strip .mosaic { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.mosaic figure { aspect-ratio: 4 / 3; border-radius: 18px; }
+.mosaic figcaption { font-size: 13px; padding: 30px 16px 12px; }
+
+.statement { background: var(--green); border: 0; padding: 84px 0; color: #f3efe6; }
+.statement .eyebrow { color: #e0b595; }
+.statement p.big { font-weight: 300; }
+.statement p.big span { background: none; color: #f0c7a8; font-style: italic; }
+
+.theme { border-bottom-color: var(--rule); }
+.themes { border-top-color: var(--green); }
+.theme .num, .theme:nth-child(n) .num { color: var(--clay); font-weight: 300; }
+.theme h3 { color: var(--green); }
+
+.card { background: #fbf9f4; border-radius: 18px; }
+.card .media { background: var(--night); }
+.badge::before { background: var(--clay); }
+.badge { color: var(--green); }
+.join { background: #fbf9f4; border-left-color: var(--clay); border-radius: 18px; }
+
+.band { background: var(--night); }
+.band a { color: #e9b89a; }
+.videos video { border-radius: 14px; }
+.wide-fig img { border-radius: 14px; }
+
+.year { color: var(--clay); font-weight: 300; }
+.pub .t { color: var(--green); }
+.tag { background: var(--paper-2); }
+
+#pi { background: #fbf9f4 !important; }
+.pi-card { background: var(--green); border-radius: 18px; }
+.pi-card a { color: #e9b89a; }
+.pi-photo { border-color: var(--green); box-shadow: 0 0 0 3px var(--clay); }
+.timeline li:first-child::before { background: var(--clay); border-color: var(--clay); }
+
+.contact { background: var(--paper-2); }
+footer { background: var(--green); color: #c9d4cb; }
+footer a { color: #f0e6d8; }
+
+.member img { border-radius: 26px; box-shadow: none; border: 0; width: 148px; height: 148px; }
+.member:nth-child(n) img { --ring: none; }
+.member .name { color: var(--green); font-weight: 500; }
+h4.group { color: var(--clay); }
+.alum img, .alum .avatar { border-radius: 18px; box-shadow: none; }
+.alum .name { color: var(--green); font-weight: 500; }
+.alumni li.has-photo img { border-radius: 12px; box-shadow: none; }
+
+.event-date { color: var(--clay); }
+.event-photos a, .event-photos .vid { border-radius: 16px; }
+.life figure { border-radius: 16px; }
+.lightbox { background: rgba(31, 44, 37, 0.95); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--clay); outline-offset: 3px; }
+@media (max-width: 980px) { .hero-art { max-width: 360px; } .strip .mosaic { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .brand img { height: 44px; } }
