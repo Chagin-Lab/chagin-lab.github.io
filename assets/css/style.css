@@ -430,3 +430,20 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--clay); outline-
 }
 .event-photos > a, .event-photos > figure { max-width: calc(var(--ar, 1.33) * 190px); }
 .event-photos.moments > figure { max-width: calc(var(--ar, 1.33) * 210px); }
+
+/* ---- Skeletal biology movies ---- */
+.movie-group { font: 400 24px/1.2 var(--serif); color: #f3efe6; margin: 46px 0 18px; padding-top: 22px; border-top: 1px solid rgba(243,239,230,.16); }
+.movie-group:first-of-type { margin-top: 10px; }
+.movies { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; align-items: start; }
+.movie { margin: 0; background: var(--night-2); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+.movie video { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #000; display: block; }
+.movie figcaption { padding: 18px 20px 20px; }
+.movie h4 { font: 500 19px/1.25 var(--serif); color: #fff; margin: 0 0 8px; }
+.movie p { font-size: 14.5px; line-height: 1.6; color: #c9d1ca; margin: 0 0 10px; }
+.movie p.src { font-size: 12.5px; line-height: 1.5; color: #96a397; margin: 0; }
+.movie p.src b { color: #dfe6df; font-weight: 600; }
+.movie p.src a { color: #e9b89a; }
+@media (max-width: 980px) { .movies { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .movies { grid-template-columns: 1fr; } }
+.movie-tag { display: inline-block; font: 600 11px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: #e0b595; margin-bottom: 8px; }
+#movies .section-head { margin-bottom: 40px; }
